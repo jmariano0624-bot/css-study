@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="list-container">
+      <h1>To Do List</h1>
+
+      <input type="text" id="task-input" placeholder="Add a new task">
+      <button id="add-task">Add Task</button>
+
+      <ul id="task-list">
+
+        <li>
+          <details>
+          <summary>Workout</summary>
+          <ul class="sub-tasks">
+            <li><input type="checkbox"> 5Km Jogging</li>
+            <li><input type="checkbox"> 12 x 4 Pulse Pushups</li>
+            <li><input type="checkbox"> 12 x 3 Diamond Push ups</li>
+            <li><input type="checkbox"> 16 x 4 Chair Dips</li>
+            <li><input type="checkbox"> 12 x 4 Crunch</li>
+          </ul>
+          </details>
+        </li>
+
+        <li>
+          <details>
+          <summary>Groceries</summary>
+          <ul class="sub-tasks">
+            <li><input type="checkbox"> 4 Knorr Sinigang Mix</li>
+            <li><input type="checkbox"> 2 KFC Banana Ketchup</li>
+            <li><input type="checkbox"> 2 Mang Tomas</li>
+            <li><input type="checkbox"> 2 Packs White Sugar</li>
+            <li><input type="checkbox"> 1 Gardenia Bread</li>
+          </ul>
+          </details>
+        </li>
+
+        <li>
+          <details>
+          <summary>Bills to Pay</summary>
+          <ul class="sub-tasks">
+            <li><input type="checkbox"> Meralco</li>
+            <li><input type="checkbox"> PLDT</li>
+            <li><input type="checkbox"> Sta. Lucia</li>
+          </ul>
+          </details>
+        </li>
+
+      </ul>
+    </div>
+  </body>
+</html>
