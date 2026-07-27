@@ -1,0 +1,86 @@
+body {
+    background-color: #383F51;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+#card {
+    background-color: #DDDBF1;
+    font-family: 'Arial', sans-serif;
+    color: #3C4F76;
+    width: 350px;
+    margin: 20px;
+    padding: 15px;
+    border: 2px solid black;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px 0px #000000;
+}
+
+#profile-picture {
+    margin: 0;
+}
+#profile-picture img {
+    width: 100%;
+    height: auto;
+    border-radius: 1%;
+}
+
+#name {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin: 10px 0 5px 0;
+}
+
+#title {
+    font-size: 1.2em;
+    margin: 0 0 10px 0;
+}
+
+#description {
+    font-size: 1em;
+    line-height: 1.5;
+    margin: 10px 0 10px 0;
+}
+
+#hobbies-text {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin: 0 auto;
+}
+
+.hobbies {
+    list-style-type: none;
+    margin: 5px auto;
+    padding-left: 10px;
+}
+
+ul li {
+    font-size: 1em;
+    margin: 5px 0;
+}
+
+#contact-button {
+    background-color: #D1BEB0;
+    font-size: 1em;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    margin: 10px auto;
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px 0px #000000;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+
+}
+
+#contact-button:hover {
+    background-color: #C3AA98;
+    box-shadow: 0px 0px 10px 0px #000000;
+    transform: scale(1.05);
+
+}
